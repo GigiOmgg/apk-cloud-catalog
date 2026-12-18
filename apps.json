@@ -1,1 +1,13 @@
-
+[
+  {
+    "id": "leena_launcher",
+    "name": "Leena Launcher",
+    "packageName": "de.m_lang.leena",
+    "version": "0.4.1-pro",
+    "category": "Launchers",
+    "description": "Lightweight multi-window desktop UI for Android with a built-in file manager, browser and media viewers.",
+    "iconUrl": "https://raw.githubusercontent.com/GigiOmgg/apk-cloud-catalog/main/icons/leena_launcher.png",
+    "apkUrl": "https://github.com/GigiOmgg/apk-cloud-catalog/releases/download/leena-launcher-0.4.1-pro/leena-launcher-0.4.1-pro.apk",
+    "sha256": "8ebf288285693b9a373a185dce53f471635f26b8d3c6dc1144597613c13acd01"
+  }
+]
