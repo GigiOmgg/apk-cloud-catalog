@@ -20,5 +20,16 @@
     "iconUrl": "https://raw.githubusercontent.com/GigiOmgg/apk-cloud-catalog/main/icons/stbemu_pro.png",
     "apkUrl": "https://github.com/GigiOmgg/apk-cloud-catalog/releases/download/stbemu-2.0.12.4-pro/stbemu-2.0.12.4-pro.apk",
     "sha256": "2b054df1435e7947818fe55db3894cfafc5cd0e30b9cb21b8e6eef72cab5a1cc"
+  },
+  {
+    "id": "kodi",
+    "name": "Kodi",
+    "packageName": "org.xbmc.kodi",
+    "version": "23.0-alpha",
+    "category": "Media",
+    "description": "Kodi media center, a free and open source cross-platform entertainment hub",
+    "iconUrl": "https://raw.githubusercontent.com/GigiOmgg/apk-cloud-catalog/main/icons/kodi.png",
+    "apkUrl": "https://github.com/GigiOmgg/apk-cloud-catalog/releases/download/kodi-23.0-alpha/kodi-23.0-alpha.apk",
+    "sha256": "74682e4b11c80c32c0dc9aeb8dc461a984701cdb2efa687dbdf4aa3a883ececb"
   }
 ]
