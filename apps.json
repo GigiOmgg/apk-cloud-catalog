@@ -31,5 +31,16 @@
     "iconUrl": "https://raw.githubusercontent.com/GigiOmgg/apk-cloud-catalog/main/icons/kodi.png",
     "apkUrl": "https://github.com/GigiOmgg/apk-cloud-catalog/releases/download/kodi-23.0-alpha/kodi-23.0-alpha.apk",
     "sha256": "74682e4b11c80c32c0dc9aeb8dc461a984701cdb2efa687dbdf4aa3a883ececb"
+  },
+  {
+    "id": "shizuku",
+    "name": "Shizuku",
+    "packageName": "moe.shizuku.privileged.api",
+    "version": "13.6.0",
+    "category": "Tools",
+    "description": "Shizuku is an open-source app for serving multiple apps that require root/adb",
+    "iconUrl": "https://raw.githubusercontent.com/GigiOmgg/apk-cloud-catalog/main/icons/shizuku.png",
+    "apkUrl": "https://github.com/GigiOmgg/apk-cloud-catalog/releases/download/shizuku-13.6.0/shizuku-13.6.0.apk",
+    "sha256": "6e273ab0e991c4e79bc8b1bbb9b9dd739ccac1a8712a541a214078886b7b790f"
   }
 ]
