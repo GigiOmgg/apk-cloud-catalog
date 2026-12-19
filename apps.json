@@ -1,5 +1,16 @@
 [
   {
+    "id": "tiktok",
+    "name": "TikTok",
+    "packageName": "com.ss.android.ugc.trill",
+    "version": "46.9.3",
+    "category": "Media & Video",
+    "description": "Videos, Music & Live Streams",
+    "iconUrl": "https://raw.githubusercontent.com/GigiOmgg/apk-cloud-catalog/main/icons/youtube.png",
+    "apkUrl": "https://github.com/GigiOmgg/apk-cloud-catalog/releases/download/tiktok-46.9.3/tiktok-46.9.3.apk",
+    "sha256": "aecc963c898b00720053c36359ca95919f4cd45369fc30814e1bd750836481e2"
+  },
+  {
     "id": "youtube",
     "name": "YouTube",
     "packageName": "com.google.android.youtube",
