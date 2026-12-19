@@ -42,5 +42,16 @@
     "iconUrl": "https://raw.githubusercontent.com/GigiOmgg/apk-cloud-catalog/main/icons/shizuku.png",
     "apkUrl": "https://github.com/GigiOmgg/apk-cloud-catalog/releases/download/shizuku-13.6.0/shizuku-13.6.0.apk",
     "sha256": "6e273ab0e991c4e79bc8b1bbb9b9dd739ccac1a8712a541a214078886b7b790f"
+  },
+  {
+    "id": "material_files",
+    "name": "Material Files",
+    "packageName": "me.zhanghai.android.files",
+    "version": "1.7.5",
+    "category": "Tools",
+    "description": "Open source Material Design file manager",
+    "iconUrl": "https://raw.githubusercontent.com/GigiOmgg/apk-cloud-catalog/main/icons/material_files.png",
+    "apkUrl": "https://github.com/GigiOmgg/apk-cloud-catalog/releases/download/material-files-1.7.5/material-files-1.7.5.apk",
+    "sha256": "f2e7f028fbddf51d7ee90ace27a1ae4b247511e12514d1def6c9e52435feac40"
   }
 ]
