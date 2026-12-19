@@ -1,5 +1,16 @@
 [
   {
+    "id": "youtube",
+    "name": "YouTube",
+    "packageName": "com.google.android.youtube",
+    "version": "21.50.523-extended",
+    "category": "Media & Video",
+    "description": "Enjoy your favorite videos and channels with the official YouTube app.",
+    "iconUrl": "https://raw.githubusercontent.com/GigiOmgg/apk-cloud-catalog/main/icons/youtube.png",
+    "apkUrl": "https://github.com/GigiOmgg/apk-cloud-catalog/releases/download/youtube-21.50.523-extended/youtube-21.50.523-extended.apk",
+    "sha256": "b8b4bd83a190976797d3b6f9077e315365276d50051c1b10de08add20d4d1824"
+  },
+  {
     "id": "termux",
     "name": "Termux",
     "packageName": "com.termux",
