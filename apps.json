@@ -1,5 +1,16 @@
 [
   {
+    "id": "duolingo",
+    "name": "Duolingo",
+    "packageName": "com.duolingo",
+    "version": "6.109.5",
+    "category": "Education",
+    "description": "Learn Spanish, French, English & Korean with language learning games & lessons.",
+    "iconUrl": "https://raw.githubusercontent.com/GigiOmgg/apk-cloud-catalog/main/icons/duolingo.png",
+    "apkUrl": "https://github.com/GigiOmgg/apk-cloud-catalog/releases/download/duolingo-6.109.5/duolingo-6.109.5.apk",
+    "sha256": "3d39563d6d85507be519b04a61ae3e2ecf787751c32666db3ca24281e5958dbb"
+  },
+  {
     "id": "freecodecamp",
     "name": "freeCodeCamp",
     "packageName": "org.freecodecamp",
@@ -59,7 +70,7 @@
     "name": "StbEmu",
     "packageName": "com.mvas.stb.emu.free",
     "version": "2.0.13.10",
-    "category": "Utilities",
+    "category": "Media",
     "description": "This app is an emulator of some specific IPTV boxes",
     "iconUrl": "https://raw.githubusercontent.com/GigiOmgg/apk-cloud-catalog/main/icons/stbemu.png",
     "apkUrl": "https://github.com/GigiOmgg/apk-cloud-catalog/releases/download/stbemu-2.0.13.10/stbemu-2.0.13.10.apk",
